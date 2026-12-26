@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=89c88ffe316a0a2c166e0f543b6e23d54fe58e29f6e0ebc2e205d48354b3947e -->
+<!-- phil-dev source-sha256=e567b80d39d712886e2da90e7c30de1ff10fedee88a2b18c4bcbf68ae45561fd -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,18 @@
 Tous les changements notables de `phil/mind-map` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.3-alpha - 2026-12-26
+
+### Sécurité
+
+- Le type de document d'un fichier OPML ou FreeMind écrit en UTF-16 ou en UTF-32 est refusé aussi : il échappait au
+  contrôle, qui cherche `<!DOCTYPE` dans les octets, et une entité de 100 ko nommée 5 000 fois donnait 500 Mo de
+  texte.
+
+### Modifié
+
+- Accepte `phil/ujo` 0.4, la version mineure qu'ouvre sa branche principale, ainsi que 0.3.
 
 ## 0.1.2-alpha - 2026-12-22
 
